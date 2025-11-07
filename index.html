@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九年级英语上册期中复习提纲 - 译林版</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        /* 全局样式 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f0f7f0;
+            color: #333;
+            line-height: 1.6;
+            padding: 15px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 标题样式 */
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #4CAF50;
+        }
+        
+        h1 {
+            color: #2e7d32;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #555;
+            font-size: 1rem;
+        }
+        
+        /* 章节样式 */
+        section {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f9fff9;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #a5d6a7;
+            font-size: 1.4rem;
+        }
+        
+        h3 {
+            color: #388e3c;
+            margin: 15px 0 10px;
+            font-size: 1.2rem;
+        }
+        
+        /* 单词和词组样式 */
+        .word-list, .phrase-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .word-item, .phrase-item {
+            padding: 12px;
+            background-color: #f1f8e9;
+            border-radius: 6px;
+            border: 1px solid #c8e6c9;
+        }
+        
+        .word, .phrase {
+            font-weight: bold;
+            color: #d32f2f;
+            margin-bottom: 5px;
+        }
+        
+        /* 高亮样式 */
+        .highlight {
+            background-color: #ffff00;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        /* 表格样式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.9rem;
+        }
+        
+        th, td {
+            border: 1px solid #c8e6c9;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f1f8e9;
+        }
+        
+        /* 语法部分样式 */
+        .grammar-point {
+            margin-bottom: 20px;
+        }
+        
+        .example {
+            background-color: #e8f5e9;
+            padding: 12px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 3px solid #4CAF50;
+        }
+        
+        /* 作文部分样式 */
+        .composition {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .composition-title {
+            color: #1565c0;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .writing-tips {
+            font-style: italic;
+            color: #555;
+            margin-top: 10px;
+        }
+        
+        /* 按钮样式 */
+        .btn-container {
+            text-align: center;
+            margin: 25px 0;
+        }
+        
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #388e3c;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.3rem;
+            }
+            
+            .word-list, .phrase-list {
+                grid-template-columns: 1fr;
+            }
+            
+            table {
+                font-size: 0.8rem;
+            }
+            
+            th, td {
+                padding: 6px;
+            }
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            
+            .btn-container {
+                display: none;
+            }
+        }
+        
+        /* 分类标签 */
+        .category {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="content">
+        <header>
+            <h1>江苏省昆山市玉山镇九年级英语上册期中复习提纲</h1>
+            <p class="subtitle">2025-2026学年 译林版 期中阳光测评英语复习资料</p>
+            <p class="subtitle">涵盖全部单词、词组、语法及作文 - 核心内容已高亮标记</p>
+        </header>
+        
+        <div class="btn-container">
+            <button id="downloadPdf">生成并下载PDF</button>
+        </div>
+        
+        <section id="vocabulary">
+            <h2>📖 全部单词与拓展形式</h2>
+            <p>以下是九年级上册Unit 1-4的全部重点单词，<span class="highlight">核心词汇已用荧光笔标出</span>：</p>
+            
+            <h3>Unit 1 单词</h3>
+            <div class="word-list">
+                <div class="word-item">
+                    <span class="word"><span class="highlight">praise</span></span>
+                    <div>n./v. 赞扬，表扬</div>
+                    <div>拓展：praiseworthy (adj.) 值得表扬的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word"><span class="highlight">born</span></span>
+                    <div>adj. 天生的</div>
+                    <div>拓展：be born with 天生具有</div>
+                </div>
+                <div class="word-item">
+                    <span class="word"><span class="highlight">curious</span></span>
+                    <div>adj. 好奇的</div>
+                    <div>拓展：curiosity (n.) 好奇心</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">attention</span>
+                    <div>n. 注意，当心</div>
+                    <div>拓展：pay attention to 注意</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">feeling</span>
+                    <div>n. 感觉，感受</div>
+                    <div>拓展：feel (v.) 感觉</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">personal</span>
+                    <div>adj. 个人的</div>
+                    <div>拓展：personally (adv.) 个人地；亲自</div>
+                </div>
+            </div>
+            
+            <h3>Unit 2 单词</h3>
+            <div class="word-list">
+                <div class="word-item">
+                    <span class="word"><span class="highlight">ancient</span></span>
+                    <div>adj. 古代的</div>
+                    <div>拓展：anciently (adv.) 在古代</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">friendship</span>
+                    <div>n. 友谊</div>
+                    <div>拓展：friend (n.) 朋友；friendly (adj.) 友好的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">relationship</span>
+                    <div>n. 关系</div>
+                    <div>拓展：relate (v.) 关联；related (adj.) 相关的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word"><span class="highlight">thought</span></span>
+                    <div>n. 想法、看法</div>
+                    <div>拓展：think (v.) 思考；thoughtful (adj.) 深思的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">countryside</span>
+                    <div>n. 乡村，乡下</div>
+                </div>
+            </div>
+            
+            <h3>Unit 3 单词</h3>
+            <div class="word-list">
+                <div class="word-item">
+                    <span class="word"><span class="highlight">winner</span></span>
+                    <div>n. 获胜者</div>
+                    <div>拓展：win (v.) 获胜；winning (adj.) 获胜的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word"><span class="highlight">university</span></span>
+                    <div>n. 大学</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">victory</span>
+                    <div>n. 胜利</div>
+                    <div>拓展：victorious (adj.) 胜利的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">peace</span>
+                    <div>n. 和平</div>
+                    <div>拓展：peaceful (adj.) 和平的；peacefully (adv.) 和平地</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">suitable</span>
+                    <div>adj. 合适的</div>
+                    <div>拓展：suit (v.) 适合；suitability (n.) 合适性</div>
+                </div>
+            </div>
+            
+            <h3>Unit 4 单词</h3>
+            <div class="word-list">
+                <div class="word-item">
+                    <span class="word"><span class="highlight">decision</span></span>
+                    <div>n. 决定</div>
+                    <div>拓展：decide (v.) 决定；decisive (adj.) 决定性的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">German</span>
+                    <div>n. 德语；德国人</div>
+                    <div>拓展：Germany (n.) 德国</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">create</span>
+                    <div>v. 创造</div>
+                    <div>拓展：creation (n.) 创造；creative (adj.) 有创造力的</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">energetic</span>
+                    <div>adj. 精力充沛的</div>
+                    <div>拓展：energy (n.) 精力</div>
+                </div>
+                <div class="word-item">
+                    <span class="word">achievement</span>
+                    <div>n. 成就</div>
+                    <div>拓展：achieve (v.) 实现</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="phrases">
+            <h2>📚 全部词组与固定搭配</h2>
+            <p>以下是九年级上册Unit 1-4的全部重点词组，<span class="highlight">核心词组已用荧光笔标出</span>：</p>
+            
+            <h3>动词词组</h3>
+            <div class="phrase-list">
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">fall behind</span></span>
+                    <div>落后。例句：If you don't study hard, you will fall behind.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">give up</span></span>
+                    <div>放弃。例句：Don't give up your dream easily.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">come up with</span></span>
+                    <div>想出，提出（主意、计划）。例句：She came up with a great solution.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">deal with</span></span>
+                    <div>处理，应对。例句：We must learn to deal with difficulties.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">look forward to</span></span>
+                    <div>期待，盼望。例句：I'm looking forward to seeing you again.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">succeed in doing sth</span>
+                    <div>成功做某事[citation:10]。例句：He succeeded in passing the exam.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">break the law</span>
+                    <div>违法[citation:10]。例句：Anyone who breaks the law will be punished.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">set up</span>
+                    <div>建立[citation:10]。例句：They set up an organization to help the poor.</div>
+                </div>
+            </div>
+            
+            <h3>介词/其他词组</h3>
+            <div class="phrase-list">
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">pay attention to</span></span>
+                    <div>注意。例句：Please pay attention to the teacher in class.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">be curious about</span></span>
+                    <div>对……感到好奇。例句：The child is curious about everything around him.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">be proud of</span></span>
+                    <div>为……感到骄傲。例句：We are proud of our country.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase"><span class="highlight">instead of</span></span>
+                    <div>代替，而不是。例句：Let's play basketball instead of watching TV.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">be against sth</span>
+                    <div>反对某事[citation:10]。例句：Many people are against the new policy.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">in order to / so as to</span>
+                    <div>为了……[citation:10]。例句：He works hard in order to succeed.</div>
+                </div>
+                <div class="phrase-item">
+                    <span class="phrase">to one's surprise</span>
+                    <div>令人惊讶的是[citation:10]。例句：To my surprise, he passed the difficult exam.</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="grammar">
+            <h2>🔍 全部语法点解析</h2>
+            
+            <div class="grammar-point">
+                <h3>1. <span class="highlight">现在完成时</span> (Present Perfect Tense)</h3>
+                <div class="example">
+                    <p><strong>结构：</strong>have/has + 过去分词</p>
+                    <p><strong>用法：</strong></p>
+                    <ul>
+                        <li>表示过去发生但对现在有影响的动作：I <span class="highlight">have finished</span> my homework. (我已经完成了作业。)</li>
+                        <li>表示从过去持续到现在的动作：He <span class="highlight">has lived</span> here for ten years. (他在这里住了十年了。)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="grammar-point">
+                <h3>2. <span class="highlight">被动语态</span> (Passive Voice)</h3>
+                <div class="example">
+                    <p><strong>结构：</strong>be + 过去分词</p>
+                    <p><strong>例句：</strong></p>
+                    <ul>
+                        <li>English <span class="highlight">is spoken</span> all over the world. (英语被全世界使用。)</li>
+                        <li>The room <span class="highlight">was cleaned</span> by my sister. (房间被我妹妹打扫了。)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="grammar-point">
+                <h3>3. <span class="highlight">条件句</span> (Conditional Sentences)</h3>
+                <div class="example">
+                    <p><strong>第一种条件句（真实条件句）：</strong>If + 一般现在时, 主语 + will/can/may + 动词原形</p>
+                    <p><strong>例句：</strong>If it <span class="highlight">rains</span> tomorrow, we <span class="highlight">will cancel</span> the picnic. (如果明天下雨，我们将取消野餐。)</p>
+                </div>
+            </div>
+            
+            <div class="grammar-point">
+                <h3>4. <span class="highlight">词性转换</span> (Word Formation)</h3>
+                <div class="example">
+                    <p><strong>动词→名词：</strong>succeed → success, decide → decision, create → creation</p>
+                    <p><strong>形容词→副词：</strong>slow → slowly, correct → correctly, loud → loudly</p>
+                    <p><strong>名词→形容词：</strong>peace → peaceful, energy → energetic, person → personal</p>
+                </div>
+            </div>
+            
+            <div class="grammar-point">
+                <h3>5. <span class="highlight">动名词和不定式</span> (Gerunds and Infinitives)</h3>
+                <div class="example">
+                    <p><strong>动名词作主语：</strong><span class="highlight">Swimming</span> is good for health. (游泳对健康有益。)</p>
+                    <p><strong>动名词作宾语：</strong>I enjoy <span class="highlight">reading</span> books. (我喜欢读书。)</p>
+                    <p><strong>不定式作目的状语：</strong>He studies hard <span class="highlight">to pass</span> the exam. (他努力学习以通过考试。)</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="composition">
+            <h2>✍️ 作文专题指导</h2>
+            <p>根据历年期中考试分析，以下作文题目出现频率较高：</p>
+            
+            <div class="composition">
+                <p class="composition-title">作文题目一：青少年是否应该做家务 </p>
+                <p><strong>题目：</strong>Should Teenagers Do Housework at Home?</p>
+                <p><strong>参考词汇：</strong>tired, help sb. with, pleased, useful skills, a sense of responsibility</p>
+                <p><strong>写作思路：</strong></p>
+                <ol>
+                    <li>开头表明观点：明确表达你是否认为青少年应该做家务</li>
+                    <li>主体段落：提供2-3个理由支持你的观点，可以使用参考词汇</li>
+                    <li>结尾：总结观点，可以提出建议</li>
+                </ol>
+                <p class="writing-tips">高分提示：使用连接词(firstly, secondly, finally)使文章更有条理，适当使用高级词汇和复杂句型。</p>
+            </div>
+            
+            <div class="composition">
+                <p class="composition-title">作文题目二：如何保护环境 </p>
+                <p><strong>题目：</strong>How to Be Green?</p>
+                <p><strong>参考词汇：</strong>reduce, reuse, recycle, protect, proud</p>
+                <p><strong>写作思路：</strong></p>
+                <ol>
+                    <li>开头：说明环境保护的重要性</li>
+                    <li>主体段落：列举2-3种你保护环境的具体做法，并解释为什么这样做</li>
+                    <li>结尾：表达你对参与环保的感受，并呼吁他人加入</li>
+                </ol>
+                <p class="writing-tips">高分提示：使用具体例子支持你的观点，如"reduce the use of plastic bags"。</p>
+            </div>
+            
+            <div class="composition">
+                <p class="composition-title">作文题目三：青少年问题与解决方法 </p>
+                <p><strong>题目：</strong>Teenage Problems and Solutions</p>
+                <p><strong>写作要点：</strong></p>
+                <ul>
+                    <li>描述你或青少年面临的问题（学习压力、人际关系等）</li>
+                    <li>详细说明你如何应对这些问题</li>
+                    <li>给出建议或总结体会</li>
+                </ul>
+                <p class="writing-tips">高分提示：使用具体事例使文章更生动，适当使用宾语从句、状语从句等复杂句型。</p>
+            </div>
+            
+            <h3>作文万能句型</h3>
+            <div class="example">
+                <p><strong>开头句型：</strong></p>
+                <ul>
+                    <li>With the development of..., more and more people... (随着……的发展，越来越多的人……)</li>
+                    <li>It is well-known that... (众所周知……)</li>
+                </ul>
+                
+                <p><strong>表达观点：</strong></p>
+                <ul>
+                    <li>In my opinion, ... (在我看来……)</li>
+                    <li>From my point of view, ... (从我的角度来看……)</li>
+                </ul>
+                
+                <p><strong>结尾句型：</strong></p>
+                <ul>
+                    <li>In conclusion, ... (总之……)</li>
+                    <li>Only in this way can we... (只有这样我们才能……)</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="tips">
+            <h2>💡 期中考试应试技巧</h2>
+            <ul>
+                <li><strong>时间管理：</strong>合理分配各部分答题时间，留出足够时间写作文</li>
+                <li><strong>审题技巧：</strong>仔细阅读题目要求，特别是作文题，确保涵盖所有要点</li>
+                <li><strong>检查环节：</strong>完成试卷后，务必检查语法、拼写和标点错误</li>
+                <li><strong>难题策略：</strong>遇到难题先标记，完成所有题目后再回头思考</li>
+            </ul>
+        </section>
+        
+        <footer>
+            <p style="text-align: center; color: #666; margin-top: 20px;">祝您在期中考试中取得优异成绩！</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('downloadPdf').addEventListener('click', function() {
+            const element = document.getElementById('content');
+            const options = {
+                margin: 1,
+                filename: '九年级英语上册期中复习提纲.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'cm', format: 'a4', orientation: 'portrait' }
+            };
+            
+            html2pdf().set(options).from(element).save();
+        });
+    </script>
+</body>
+</html>
